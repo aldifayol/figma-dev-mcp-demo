@@ -1,0 +1,83 @@
+.desktop-layout {
+  width: 1440px;
+  height: 1024px;
+  background-color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.background-image-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.lines-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.line {
+  position: absolute;
+  background-color: #000000;
+  left: 608px;
+}
+
+.line-1 {
+  top: 136px;
+  width: 37px;
+  height: 3px;
+}
+
+.line-2 {
+  top: 139px;
+  width: 37px;
+  height: 0px;
+}
+
+.line-3 {
+  top: 136px;
+  width: 37px;
+  height: 7px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1440px) {
+  .desktop-layout {
+    width: 100vw;
+    height: 100vh;
+    max-width: 1440px;
+    max-height: 1024px;
+  }
+
+  .line {
+    left: calc(608px * (100vw / 1440px));
+  }
+
+  .line-1 {
+    top: calc(136px * (100vh / 1024px));
+  }
+
+  .line-2 {
+    top: calc(139px * (100vh / 1024px));
+  }
+
+  .line-3 {
+    top: calc(136px * (100vh / 1024px));
+  }
+}
